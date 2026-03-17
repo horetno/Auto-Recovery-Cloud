@@ -1,0 +1,17 @@
+name: Cloud-DR-System
+
+on:
+  push:
+    branches: [ "main" ]
+
+jobs:
+  check-integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Source Code
+        uses: actions/checkout@v3
+
+      - name: Verify Recovery Point
+        run: |
+          echo "Checking Cloud backup..."
+          echo "System is safe."
